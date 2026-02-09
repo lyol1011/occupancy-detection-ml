@@ -1,6 +1,7 @@
 # Occupancy Detection from Sensor Data (Data Mining & ML Project)
 
-Group project from **“Data Mining & Grundlagen Maschinelles Lernen 1” (WS 2025/26)**.
+Group project from **DSCB320 - Data Mining & Grundlagen Maschinelles Lernen 1 (WS 2025/26)**.
+
 Goal: train a classification model that predicts **room occupancy (Anwesenheit: 1/0)** from building sensor measurements and selects a model under a simple business cost/comfort scenario.
 
 > Educational project only.
